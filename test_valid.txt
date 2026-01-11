@@ -1,0 +1,8 @@
+Shuru {
+    ginti x;
+    x = 20;
+    agar (x > 10){
+       Likho(Bara hai);
+}   warna {
+       Likho(Bara nahi hai);
+} Khatam

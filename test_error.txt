@@ -1,0 +1,4 @@
+Shuru {
+   ginti x
+   x = 10;
+} Khatam
